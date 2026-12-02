@@ -23,11 +23,11 @@
         "IsfromValidation": true,
         "Iswait": false,
         "JsonIMDB": null,
-        "JsonUI": "[{\"widgetId\":\"dsStart_dropped\",\"UniqueId\":\"0\",\"stepId\":\"0\",\"description\":\"Val-6731_RDBMS\",\"position\":\"position: absolute; left: 83px; top: 202.5px;\",\"mapping\":\"\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"commented\":\"false\"},{\"widgetId\":\"dsRelTable_dropped.1\",\"UniqueId\":\"2\",\"stepId\":\"1\",\"description\":\"Read data from \\\"TEMP.PUBLIC.EMPLOYEE_DATA\\\" for data source \\\"snowflake_JDBC\\\"\",\"position\":\"position: absolute; left: 291px; top: 202px;\",\"mapping\":\"2,1-[0,0]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"commented\":\"false\"},{\"widgetId\":\"dcSimpleProjection_dropped.2\",\"UniqueId\":\"65\",\"stepId\":\"2\",\"description\":\"Transform data from TEMP.PUBLIC.EMPLOYEE_DATA\",\"position\":\"position: absolute; left: 470px; top: 201px;\",\"mapping\":\"65,2-[2,1]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"dsstep\":\"1\",\"commented\":\"false\"},{\"widgetId\":\"dcAggregation_dropped.3\",\"UniqueId\":\"67\",\"stepId\":\"3\",\"description\":\"Aggregate data by EMPLOYEE_ID,FIRST_NAME,LAST_NAME,EMAIL,DEPARTMENT,\",\"position\":\"position: absolute; left: 634px; top: 197px;\",\"mapping\":\"67,3-[65,2]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"dsstep\":\"1\",\"commented\":\"false\"},{\"widgetId\":\"Range_dropped.4\",\"UniqueId\":\"14\",\"stepId\":\"4\",\"description\":\"rtert\",\"position\":\"position: absolute; left: 820px; top: 201px;\",\"mapping\":\"14,4-[67,3]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"dsstep\":\"1\",\"commented\":\"false\",\"activestatus\":\"true\"}]",
+        "JsonUI": "[{\"widgetId\":\"dsStart_dropped\",\"UniqueId\":\"0\",\"stepId\":\"0\",\"description\":\"Val-6731_RDBMS\",\"position\":\"position: absolute; left: 83px; top: 202.5px;\",\"mapping\":\"\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"commented\":\"false\"},{\"widgetId\":\"dsRelTable_dropped.1\",\"UniqueId\":\"2\",\"stepId\":\"1\",\"description\":\"Read data from \\\"TEMP.PUBLIC.EMPLOYEE_DATA\\\" for data source \\\"snowflake_JDBC\\\"\",\"position\":\"position: absolute; left: 291px; top: 202px;\",\"mapping\":\"2,1-[0,0]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"commented\":\"false\"},{\"widgetId\":\"dcSimpleProjection_dropped.2\",\"UniqueId\":\"65\",\"stepId\":\"2\",\"description\":\"Transform data from TEMP.PUBLIC.EMPLOYEE_DATA\",\"position\":\"position: absolute; left: 470px; top: 201px;\",\"mapping\":\"65,2-[2,1]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"dsstep\":\"1\",\"commented\":\"false\"},{\"widgetId\":\"dcAggregation_dropped.3\",\"UniqueId\":\"67\",\"stepId\":\"3\",\"description\":\"Aggregate data by EMPLOYEE_ID,FIRST_NAME,LAST_NAME,EMAIL,DEPARTMENT,\",\"position\":\"position: absolute; left: 634px; top: 197px;\",\"mapping\":\"67,3-[65,2]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"dsstep\":\"1\",\"commented\":\"false\"},{\"widgetId\":\"Range_dropped.4\",\"UniqueId\":\"14\",\"stepId\":\"4\",\"description\":\"rtert\",\"position\":\"position: absolute; left: 820px; top: 201px;\",\"mapping\":\"14,4-[67,3]\",\"warning\":null,\"decision\":null,\"status\":\"true\",\"dsstep\":\"1\",\"commented\":\"false\",\"activestatus\":\"true\",\"mlrecommended\":\"false\"}]",
         "Priority": null,
         "ModifiedBy": "Vinay",
         "MigratedOn": null,
-        "ModifiedOn": "2026-12-02T07:38:09.1",
+        "ModifiedOn": "2026-12-02T07:38:44.463",
         "QualityDimension": null,
         "RiskCategoryId": null,
         "RiskProfile": null,
@@ -178,7 +178,7 @@
         "Position": "position: absolute; left: 470px; top: 201px;",
         "CreatedOn": "2026-12-02T07:37:17.473",
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "ModifiedOn": "2026-12-02T07:37:28.11",
+        "ModifiedOn": "2026-12-02T07:38:30.043",
         "ModifiedBy": "Vinay",
         "Status": true,
         "ErrorCodes": null,
@@ -211,11 +211,11 @@
         "Step": 3,
         "StepMapping": "67,3-[65,2]",
         "TransformationId": 67,
-        "Description": "Aggregate data from TEMP.PUBLIC.EMPLOYEE_DATA",
+        "Description": "Aggregate data by <b>EMPLOYEE_ID,FIRST_NAME,LAST_NAME,EMAIL,DEPARTMENT,</b>",
         "Position": "position: absolute; left: 634px; top: 197px;",
         "CreatedOn": "2026-12-02T07:37:30.857",
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "ModifiedOn": "2026-12-02T07:37:34.787",
+        "ModifiedOn": "2026-12-02T07:38:38.37",
         "ModifiedBy": "Vinay",
         "Status": true,
         "ErrorCodes": null,
@@ -274,7 +274,7 @@
         "IsActive": true,
         "Comments": null,
         "RunTimeJSON": null,
-        "IsMLRecommended": null,
+        "IsMLRecommended": false,
         "QueryTimeOut": null
       }
     ],
@@ -473,7 +473,7 @@
     "AdvancedObjectFilter": [],
     "SimpleAggregations": [
       {
-        "Id": 1713,
+        "Id": 1723,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -484,7 +484,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -495,7 +495,7 @@
         "QueryId": null
       },
       {
-        "Id": 1714,
+        "Id": 1724,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -506,7 +506,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -517,7 +517,7 @@
         "QueryId": null
       },
       {
-        "Id": 1715,
+        "Id": 1725,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -528,7 +528,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -539,7 +539,7 @@
         "QueryId": null
       },
       {
-        "Id": 1716,
+        "Id": 1726,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -550,7 +550,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -561,7 +561,7 @@
         "QueryId": null
       },
       {
-        "Id": 1717,
+        "Id": 1727,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -572,7 +572,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -583,7 +583,7 @@
         "QueryId": null
       },
       {
-        "Id": 1718,
+        "Id": 1728,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -594,7 +594,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -605,7 +605,7 @@
         "QueryId": null
       },
       {
-        "Id": 1719,
+        "Id": 1729,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -616,18 +616,18 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
         "AliasColumnName": "SALARY",
         "Description": null,
-        "UserDefinedDataType": "String",
-        "SystemDefinedDataType": "String",
+        "UserDefinedDataType": "Integer",
+        "SystemDefinedDataType": "Integer",
         "QueryId": null
       },
       {
-        "Id": 1720,
+        "Id": 1730,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -638,18 +638,18 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
         "AliasColumnName": "HIRE_DATE",
         "Description": null,
-        "UserDefinedDataType": "String",
-        "SystemDefinedDataType": "String",
+        "UserDefinedDataType": "Date",
+        "SystemDefinedDataType": "Date",
         "QueryId": null
       },
       {
-        "Id": 1721,
+        "Id": 1731,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -660,7 +660,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -671,7 +671,7 @@
         "QueryId": null
       },
       {
-        "Id": 1722,
+        "Id": 1732,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DCStepId": 55899,
@@ -682,7 +682,7 @@
         "AggregationType": "",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:34.69",
+        "CreatedOn": "2026-12-02T07:38:38.267",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -695,7 +695,7 @@
     ],
     "SimpleProjections": [
       {
-        "Id": 6759,
+        "Id": 6769,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -708,7 +708,7 @@
         "UserDefinedDataType": "Integer",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -722,7 +722,7 @@
         "Scale": null
       },
       {
-        "Id": 6760,
+        "Id": 6770,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -735,7 +735,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -749,7 +749,7 @@
         "Scale": null
       },
       {
-        "Id": 6761,
+        "Id": 6771,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -762,7 +762,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -776,7 +776,7 @@
         "Scale": null
       },
       {
-        "Id": 6762,
+        "Id": 6772,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -789,7 +789,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -803,7 +803,7 @@
         "Scale": null
       },
       {
-        "Id": 6763,
+        "Id": 6773,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -816,7 +816,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -830,7 +830,7 @@
         "Scale": null
       },
       {
-        "Id": 6764,
+        "Id": 6774,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -843,7 +843,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -857,7 +857,7 @@
         "Scale": null
       },
       {
-        "Id": 6765,
+        "Id": 6775,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -867,10 +867,10 @@
         "ColumnName": "SALARY",
         "AliasColumnName": "SALARY",
         "SystemDefinedDataType": "NUMBER",
-        "UserDefinedDataType": "String",
+        "UserDefinedDataType": "Integer",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -884,7 +884,7 @@
         "Scale": null
       },
       {
-        "Id": 6766,
+        "Id": 6776,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -894,10 +894,10 @@
         "ColumnName": "HIRE_DATE",
         "AliasColumnName": "HIRE_DATE",
         "SystemDefinedDataType": "DATE",
-        "UserDefinedDataType": "String",
+        "UserDefinedDataType": "Date",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -911,7 +911,7 @@
         "Scale": null
       },
       {
-        "Id": 6767,
+        "Id": 6777,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -924,7 +924,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -938,7 +938,7 @@
         "Scale": null
       },
       {
-        "Id": 6768,
+        "Id": 6778,
         "ScenarioId": 22647,
         "CSV_Id": 0,
         "DcStepId": 55898,
@@ -951,7 +951,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "22ec0bb9-e6cf-4e2f-887e-4ffb225af252",
-        "CreatedOn": "2026-12-02T07:37:28.073",
+        "CreatedOn": "2026-12-02T07:38:29.953",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
