@@ -15,7 +15,7 @@
         "IsUsedInVariableBuilder": null,
         "CreatedOn": "2026-12-08T06:57:10.99",
         "CreatedBy": "Vinay",
-        "ModifiedOn": "2026-12-08T06:58:12.46",
+        "ModifiedOn": "2026-12-08T06:58:46.117",
         "ModifiedBy": "Vinay",
         "Status": true,
         "IsHeavyWeightEngine": null,
@@ -361,8 +361,8 @@
         "Position": "position: absolute; left: 487px; top: 201px;",
         "CreatedOn": "2026-12-08T06:58:03.623",
         "CreatedBy": "Vinay",
-        "ModifiedOn": null,
-        "ModifiedBy": null,
+        "ModifiedOn": "2026-12-08T06:58:42.213",
+        "ModifiedBy": "Vinay",
         "Status": true,
         "ErrorCodes": null,
         "SourceOrTarget": null,
@@ -396,8 +396,8 @@
         "Position": null,
         "CreatedOn": "2026-12-08T06:58:12.457",
         "CreatedBy": "Vinay",
-        "ModifiedOn": null,
-        "ModifiedBy": null,
+        "ModifiedOn": "2026-12-08T06:58:46.113",
+        "ModifiedBy": "Vinay",
         "Status": true,
         "ErrorCodes": null,
         "SourceOrTarget": null,
@@ -425,7 +425,7 @@
     "AdvancedObjectFilter": [],
     "SimpleProjections": [
       {
-        "Id": 6817,
+        "Id": 6827,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -438,7 +438,7 @@
         "UserDefinedDataType": "Integer",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -452,7 +452,7 @@
         "Scale": null
       },
       {
-        "Id": 6818,
+        "Id": 6828,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -465,7 +465,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -479,7 +479,7 @@
         "Scale": null
       },
       {
-        "Id": 6819,
+        "Id": 6829,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -492,7 +492,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -506,7 +506,7 @@
         "Scale": null
       },
       {
-        "Id": 6820,
+        "Id": 6830,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -519,7 +519,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -533,7 +533,7 @@
         "Scale": null
       },
       {
-        "Id": 6821,
+        "Id": 6831,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -546,7 +546,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -560,7 +560,7 @@
         "Scale": null
       },
       {
-        "Id": 6822,
+        "Id": 6832,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -573,7 +573,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -587,7 +587,7 @@
         "Scale": null
       },
       {
-        "Id": 6823,
+        "Id": 6833,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -597,10 +597,10 @@
         "ColumnName": "SALARY",
         "AliasColumnName": "SALARY",
         "SystemDefinedDataType": "NUMBER",
-        "UserDefinedDataType": "Integer",
+        "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -614,7 +614,7 @@
         "Scale": null
       },
       {
-        "Id": 6824,
+        "Id": 6834,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -624,10 +624,10 @@
         "ColumnName": "HIRE_DATE",
         "AliasColumnName": "HIRE_DATE",
         "SystemDefinedDataType": "DATE",
-        "UserDefinedDataType": "Date",
+        "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -641,7 +641,7 @@
         "Scale": null
       },
       {
-        "Id": 6825,
+        "Id": 6835,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -654,7 +654,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
@@ -668,7 +668,7 @@
         "Scale": null
       },
       {
-        "Id": 6826,
+        "Id": 6836,
         "ScenarioId": null,
         "CSV_Id": 0,
         "DcStepId": 56929,
@@ -681,7 +681,7 @@
         "UserDefinedDataType": "String",
         "IsPrimary": false,
         "CreatedBy": "Vinay",
-        "CreatedOn": "2026-12-08T06:58:03.503",
+        "CreatedOn": "2026-12-08T06:58:42.063",
         "ModifiedBy": null,
         "ModifiedOn": null,
         "JSON": null,
