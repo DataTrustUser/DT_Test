@@ -15,7 +15,7 @@
         "IsUsedInVariableBuilder": null,
         "CreatedOn": "2026-12-21T07:11:46.22283",
         "CreatedBy": "Dhanusha",
-        "ModifiedOn": "2026-12-21T07:24:40.688049",
+        "ModifiedOn": "2026-12-21T09:13:10.348107",
         "ModifiedBy": "Dhanusha",
         "Status": true,
         "IsHeavyWeightEngine": null,
@@ -445,7 +445,7 @@
         "AttachResultsInEmail": true,
         "ExportType": null,
         "RaiseDefect": false,
-        "ModifiedOn": "2026-12-21T07:24:40.682255",
+        "ModifiedOn": "2026-12-21T09:13:10.341717",
         "ModifiedBy": "b8b7a942-0f0d-4a40-927a-0a4ea1f5029d",
         "Status": null,
         "DependantStepId": 0,
@@ -464,7 +464,7 @@
         "SendExtrenalLink": null,
         "AttachResultSummary": null,
         "PdfAttachment": false,
-        "AttachFileInEmail": true
+        "AttachFileInEmail": false
       }
     ],
     "DataProfilings": [],
