@@ -15,7 +15,7 @@
         "IsUsedInVariableBuilder": null,
         "CreatedOn": "2026-12-21T17:11:47.416854",
         "CreatedBy": "automationuser",
-        "ModifiedOn": "2026-12-21T17:12:20.879747",
+        "ModifiedOn": "2026-12-21T17:12:36.943928",
         "ModifiedBy": "automationuser",
         "Status": true,
         "IsHeavyWeightEngine": null,
@@ -733,9 +733,9 @@
         "DelayedTargetCompare": null,
         "AttachResultsInEmail": true,
         "ExportType": null,
-        "RaiseDefect": null,
-        "ModifiedOn": null,
-        "ModifiedBy": null,
+        "RaiseDefect": false,
+        "ModifiedOn": "2026-12-21T17:12:36.938467",
+        "ModifiedBy": "feec45cb-5cef-465b-bca3-4d59f2608736",
         "Status": null,
         "DependantStepId": 0,
         "Scenario_Header_Id": null,
@@ -753,7 +753,7 @@
         "SendExtrenalLink": null,
         "AttachResultSummary": null,
         "PdfAttachment": false,
-        "AttachFileInEmail": true
+        "AttachFileInEmail": false
       }
     ],
     "DataProfilings": [],
